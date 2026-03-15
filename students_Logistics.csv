@@ -1,0 +1,5 @@
+id,name,faculty,GPA,parentName,parentPhone,email
+SV006,Nguyen Duc F,Logistics,0.00,Nguyen Thi G,0905888999,f.nguyen@stu.edu.vn
+SV009,Le Van I,Logistics,0.00,Le Thi K,0905222555,i.le@stu.edu.vn
+SV013,Pham Duc N,Logistics,8.22,Pham Thi O,0905555444,n.pham@stu.edu.vn
+SV017,Tran Van R,Logistics,7.99,Tran Thi S,0905999888,r.tran@stu.edu.vn

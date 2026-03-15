@@ -1,0 +1,6 @@
+id,name,faculty,GPA,parentName,parentPhone,email
+SV005,Hoang Thi E,English,0.00,Hoang Van F,0905667788,e.hoang@stu.edu.vn
+SV008,Pham Thi H,English,0.00,Pham Van I,0905777333,h.pham@stu.edu.vn
+SV012,Tran Thi M,English,8.07,Tran Van N,0905444333,m.tran@stu.edu.vn
+SV016,Do Thi Q,English,8.43,Do Van R,0905888777,q.do@stu.edu.vn
+SV020,Vo Thi U,English,7.90,Vo Van V,0905333444,u.vo@stu.edu.vn

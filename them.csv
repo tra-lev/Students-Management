@@ -1,0 +1,11 @@
+id,name,gender,birthYear,faculty,score1,score2,score3,parentName,parentPhone,email
+SV011,Nguyen Minh L,Nam,2003,CNTT,8.6,9.0,8.4,Nguyen Van M,0905333222,l.nguyen@stu.edu.vn
+SV012,Tran Thi M,Nữ,2004,English,7.8,8.3,8.1,Tran Van N,0905444333,m.tran@stu.edu.vn
+SV013,Pham Duc N,Nam,2002,Logistics,8.1,8.5,8.0,Pham Thi O,0905555444,n.pham@stu.edu.vn
+SV014,Le Thi O,Nữ,2005,Business,9.0,8.7,9.2,Le Van P,0905666555,o.le@stu.edu.vn
+SV015,Hoang Van P,Nam,2003,CNTT,8.2,8.9,7.6,Hoang Thi Q,0905777666,p.hoang@stu.edu.vn
+SV016,Do Thi Q,Nữ,2004,English,8.5,8.0,8.8,Do Van R,0905888777,q.do@stu.edu.vn
+SV017,Tran Van R,Nam,2002,Logistics,7.9,8.2,7.8,Tran Thi S,0905999888,r.tran@stu.edu.vn
+SV018,Nguyen Thi S,Nữ,2003,Business,8.7,9.1,9.3,Nguyen Van T,0905111000,s.nguyen@stu.edu.vn
+SV019,Pham Van T,Nam,2005,CNTT,9.0,8.5,9.1,Pham Thi U,0905222111,t.pham@stu.edu.vn
+SV020,Vo Thi U,Nữ,2004,English,7.6,7.9,8.2,Vo Van V,0905333444,u.vo@stu.edu.vn

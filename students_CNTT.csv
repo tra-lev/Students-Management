@@ -1,0 +1,7 @@
+id,name,faculty,GPA,parentName,parentPhone,email
+SV001,Nguyen Van A,CNTT,0.00,Tran Thi B,0905123456,a.nguyen@stu.edu.vn
+SV004,Tran Quang D,CNTT,0.00,Tran Van E,0905444333,d.tran@stu.edu.vn
+SV007,Do Van G,CNTT,0.00,Do Thi H,0905000111,g.do@stu.edu.vn
+SV011,Nguyen Minh L,CNTT,8.70,Nguyen Van M,0905333222,l.nguyen@stu.edu.vn
+SV015,Hoang Van P,CNTT,8.31,Hoang Thi Q,0905777666,p.hoang@stu.edu.vn
+SV019,Pham Van T,CNTT,8.84,Pham Thi U,0905222111,t.pham@stu.edu.vn
